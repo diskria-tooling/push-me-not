@@ -15,7 +15,7 @@ shortcut, leaving only a safe **Commit** button.
 
 1. Download `push_me_not-*.zip` from **Releases**.
 2. Open **Settings** (`Ctrl+Alt+S` / `Cmd+,`) → **Plugins** → ⚙️ → **Install Plugin from Disk...**.
-3. Select the downloaded `.zip` file and restart the IDE.
+3. Select the downloaded `.zip` file and reopen your project (or restart the IDE).
 
 ### Build from Source
 
