@@ -1,4 +1,6 @@
-/.idea/
-/.gradle/
-/build/
-gradle.properties
+.idea/*
+!.idea/dictionaries/
+.gradle/
+.kotlin/
+.intellijPlatform
+build/
